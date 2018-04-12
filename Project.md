@@ -15,10 +15,10 @@ Students send messages to advisors, score for professors, TAs and advisors. Prof
 ### User to domain object
 Students check his department and check/update/delete/insert his course registration. He can also send messages.
 Professors send messages, update information about specific section and course.
-TAs send messages and give grades in specific course.
-Advisors send messages and add someone into course.
+TAs send review and give grades in specific course.
+Advisors send review and add someone into course.
 ### Domain object to domain object
-Department contains courses. Course contains sections. Messages interact with other domain objects. 
+Department contains courses. Course contains sections. Reviews interact with other domain objects. 
 
 
 
