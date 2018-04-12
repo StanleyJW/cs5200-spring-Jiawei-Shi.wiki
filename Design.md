@@ -1,14 +1,21 @@
 # Class Diagram
-![](http://wx3.sinaimg.cn/mw690/e84d81d2gy1fosgcispd5j20xn0xgwfx.jpg)
+![](http://chuantu.biz/t6/282/1523554401x-1404815707.png)
  
-If the class diagram doesn't show up, please enter the URL to check. https://www.processon.com/view/link/5a917ea9e4b0874437cf00ee
+
 ## Description
 ### User Goals
-As a chef, he can sign in as a chef account. He can view the order that customers confirmed and decide whether accept that order or not. Most importantly, he can update the recipe and ingredient in that recipe to follow the need of customers. As a customer, he can view the recipe and make decision whether ordering. He can make payment after he has ordered. He can vote for the specific recipe. And also, he can choose the cuisine style as his favorite. As a admin, he can update/delete/insert/view the customers and chef's account and do the same thing to every tables and relations.
+As a student, he can sign in or register as a student account. He can evaluate and score for the professor, TAs and advisors. Also,He can send messages to advisors to communicate. Meanwhile, he can insert/update/delete/select his own courses registration and see grades in his course list. 
+As a professor, he can sign in or register as a professor account. He can insert/update/delete/select students' grade in his domain and do the same thing to courses that he teaches. He has rights to decide which student will be his TA. And also, professor could send messages to advisors to communicate. 
+As a TA, he can sign in or register as a TA account. He can insert/update/delete/select students' grades in his domain course. And he can score for the teachers and send messages to advisors.
+As a advisor, he can sign in or register as a advisor account. What he will do is to interact with several roles and make things easy to do. Meanwhile, he can add student in a specific section in a course.
+As a admin, he can update/delete/insert/view all roles' account and do the same thing to every tables and relations.
+As a anonymous, he can check the professor information and related information about classes and courses without sign in or register for any account.
 ### User to user
-chef can send messages to customers and he can decide whether to accept the specific order that customer made. customer can send message to chef and vote for the chef.
+Students send messages to advisors, score for professors, TAs and advisors. Professors grade for students in specific section and send messages to advisors. TAs score for the professors and grade for the students. Advisors add students in specific class and send messages to students TAs and professors.
 ### User to domain object
-chef add ingredient. Chef add recipes. Customer make payment, view the recipes and make order and select specific cuisine style as his favorite.
-
+Students check his department and check/update/delete/insert his course registration. He can also send messages.
+Professors send messages, update information about specific section and course.
+TAs send review and give grades in specific course.
+Advisors send review and add someone into course.
 ### Domain object to domain object
-Recipe includes ingredient. Recipe is a kind of cuisine style. Ingredient is a kind of recipe and is in cuisine style. Cuisine style includes kinds of recipes and lots of ingredient.
+Department contains courses. Course contains sections. Reviews interact with other domain objects. 
